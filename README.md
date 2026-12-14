@@ -1,6 +1,6 @@
 ### Hi, I'm Sanyam Sanjay Sharma — Applied AI & ML Developer
 
-Consultant at **Infosys** with **5+ years of experience** across enterprise data pipelines, Python automation, analytics delivery, and predictive ML systems. Most recently built a **Google BigQuery + Python** capacity-planning and demand-forecasting prototype for a US financial services ODC to prevent compute overprovisioning and underprovisioning.
+Consultant at **Infosys** with **6+ years of experience** across enterprise data pipelines, Python automation, analytics delivery, and predictive ML systems. Most recently built a **Google BigQuery + Python** capacity-planning and demand-forecasting prototype for a US financial services ODC to prevent compute overprovisioning and underprovisioning.
 
 Outside client delivery, I build full-stack GenAI, NLP, and deterministic AI validation applications:
 
